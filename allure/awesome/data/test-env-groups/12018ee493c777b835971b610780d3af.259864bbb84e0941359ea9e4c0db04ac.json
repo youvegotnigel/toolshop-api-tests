@@ -1,0 +1,1 @@
+{"id":"12018ee493c777b835971b610780d3af.259864bbb84e0941359ea9e4c0db04ac","fullName":"brands/brands.delete.spec.ts › DELETE /brands/{id} › only an admin can delete a brand, and it is then gone","name":"only an admin can delete a brand, and it is then gone","status":"passed","testResultsByEnv":{"default":"1f5a4c4fabb9a52118e9b2cde34086ac"}}

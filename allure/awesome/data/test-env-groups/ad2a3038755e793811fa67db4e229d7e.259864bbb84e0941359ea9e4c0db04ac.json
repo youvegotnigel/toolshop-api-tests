@@ -1,0 +1,1 @@
+{"id":"ad2a3038755e793811fa67db4e229d7e.259864bbb84e0941359ea9e4c0db04ac","fullName":"products/product-specs.post.spec.ts › POST /products/{productId}/specs › a shopper who is not logged in cannot add specs","name":"a shopper who is not logged in cannot add specs","status":"passed","testResultsByEnv":{"default":"19e28e62814fdc86d3ae32b19c4ff67f"}}
