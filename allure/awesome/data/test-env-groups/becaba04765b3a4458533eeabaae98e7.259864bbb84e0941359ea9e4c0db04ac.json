@@ -1,0 +1,1 @@
+{"id":"becaba04765b3a4458533eeabaae98e7.259864bbb84e0941359ea9e4c0db04ac","fullName":"products/products.patch.spec.ts › PATCH /products/{id} › a price that is not a number is rejected","name":"a price that is not a number is rejected","status":"passed","testResultsByEnv":{"default":"0dce25fc23a91e017082c8fa9e0afde9"}}

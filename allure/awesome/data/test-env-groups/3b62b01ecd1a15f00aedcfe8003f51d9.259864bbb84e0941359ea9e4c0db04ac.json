@@ -1,0 +1,1 @@
+{"id":"3b62b01ecd1a15f00aedcfe8003f51d9.259864bbb84e0941359ea9e4c0db04ac","fullName":"brands/brands.post.spec.ts › POST /brands › a brand is rejected when the slug contains spaces","name":"a brand is rejected when the slug contains spaces","status":"passed","testResultsByEnv":{"default":"6ccbd651f7f9d99de5c2e9b330cd01ca"}}

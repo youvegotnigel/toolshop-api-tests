@@ -1,0 +1,1 @@
+{"id":"59ce73b50625d7f0258106f6cee61015.259864bbb84e0941359ea9e4c0db04ac","fullName":"checkout/payment.check.spec.ts › POST /payment/check › a card payment is rejected when the CVV has letters","name":"a card payment is rejected when the CVV has letters","status":"passed","testResultsByEnv":{"default":"e8b63edc4aaf500a50049bb86b3dc1b8"}}

@@ -1,0 +1,1 @@
+{"id":"5e19487b6cb8a7532a419bf9c1977c4f.259864bbb84e0941359ea9e4c0db04ac","fullName":"checkout/invoices.post.spec.ts › POST /invoices › a shopper who is not logged in must use guest checkout","name":"a shopper who is not logged in must use guest checkout","status":"passed","testResultsByEnv":{"default":"10b77d9a37065c5e2fc815b28ba3703d"}}

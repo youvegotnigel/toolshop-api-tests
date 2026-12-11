@@ -1,0 +1,1 @@
+{"id":"867752c924f905eff0354cda83e9cf68.259864bbb84e0941359ea9e4c0db04ac","fullName":"categories/categories.get.spec.ts › GET /categories/tree/{id} › opening a category that does not exist returns not found","name":"opening a category that does not exist returns not found","status":"passed","testResultsByEnv":{"default":"d36cc0517d2ce0c77e608009a3c4c011"}}

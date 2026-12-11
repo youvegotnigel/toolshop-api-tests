@@ -1,0 +1,6 @@
+2026-12-11T16:27:50.196Z INFO  [w:3] Logged in as admin (token valid 300s)
+2026-12-11T16:28:03.310Z INFO  [w:3] Sweep products: removed 0, kept 14 (pinned by invoices until the hourly reset)
+2026-12-11T16:28:03.310Z INFO  [w:3] Sweep subcategories: removed 0, kept 0 (pinned by invoices until the hourly reset)
+2026-12-11T16:28:04.723Z INFO  [w:3] Sweep categories: removed 0, kept 14 (pinned by invoices until the hourly reset)
+2026-12-11T16:28:06.594Z INFO  [w:3] Sweep brands: removed 0, kept 14 (pinned by invoices until the hourly reset)
+2026-12-11T16:28:08.359Z INFO  [w:3] Sweep customers: removed 0, kept 13 (pinned by invoices until the hourly reset)
