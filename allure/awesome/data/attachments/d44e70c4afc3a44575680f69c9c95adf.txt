@@ -1,0 +1,3 @@
+2026-12-19T06:11:54.225Z INFO  [w:1] Registered test customer 01ma6ev94sm2sbw161q2tamp8b
+2026-12-19T06:11:54.818Z INFO  [w:1] Logged in as customer (token valid 300s)
+2026-12-19T06:11:55.320Z INFO  [w:1] Logged in as admin (token valid 300s)

@@ -1,0 +1,4 @@
+2026-12-19T06:13:33.061Z INFO  [w:1] cleanup kept: delete product 01ma6ey78eeh5qfc1pfpcveh3w (referenced by invoice INV-2026000022; invoices cannot be deleted, the hourly reset removes them)
+2026-12-19T06:13:33.439Z INFO  [w:1] cleanup kept: delete category 01ma6ey6w4mxty6bdh0ygdmmk6 (referenced by invoice INV-2026000022; invoices cannot be deleted, the hourly reset removes them)
+2026-12-19T06:13:33.840Z INFO  [w:1] cleanup kept: delete brand 01ma6ey6fncpt072d0e95esf1d (referenced by invoice INV-2026000022; invoices cannot be deleted, the hourly reset removes them)
+2026-12-19T06:13:34.223Z INFO  [w:1] cleanup kept: delete customer 01ma6ey5n34ynag8yedwarvnv5 (referenced by invoice INV-2026000022; invoices cannot be deleted, the hourly reset removes them)

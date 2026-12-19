@@ -1,0 +1,1 @@
+{"id":"15f136d921fc09264a6738fa0a9a8b8d.259864bbb84e0941359ea9e4c0db04ac","fullName":"users/users.register.spec.ts › POST /users/register › registration is rejected when the email is missing","name":"registration is rejected when the email is missing","status":"passed","testResultsByEnv":{"default":"98749dd00c31056fd3f8a4a606ed4db0"}}

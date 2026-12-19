@@ -1,0 +1,3 @@
+2026-12-19T06:12:53.866Z INFO  [w:2] cleanup kept: delete product 01ma6ex1a99bz3rh6tx1ecn06q (referenced by guest invoice INV-2026000012; removed by the hourly reset)
+2026-12-19T06:12:54.297Z INFO  [w:2] cleanup kept: delete category 01ma6ex0y3rckdqzwxnwq1wad3 (referenced by guest invoice INV-2026000012; removed by the hourly reset)
+2026-12-19T06:12:54.739Z INFO  [w:2] cleanup kept: delete brand 01ma6ex0gp5b4w763mwe24p68j (referenced by guest invoice INV-2026000012; removed by the hourly reset)
