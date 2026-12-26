@@ -1,0 +1,3 @@
+2026-12-26T07:16:54.676Z INFO  [w:1] Registered test customer 01markbb71twjv5deaa6fqpj79
+2026-12-26T07:16:55.044Z INFO  [w:1] Logged in as customer (token valid 300s)
+2026-12-26T07:16:55.453Z INFO  [w:1] Logged in as admin (token valid 300s)
