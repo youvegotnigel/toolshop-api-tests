@@ -1,0 +1,2 @@
+2027-01-02T07:49:05.087Z INFO  [w:1] Logged in as admin (token valid 300s)
+2027-01-02T07:49:05.691Z INFO  [w:1] Logged in as customer (token valid 300s)

@@ -1,0 +1,3 @@
+2027-01-02T07:46:18.659Z INFO  [w:2] cleanup kept: delete product 01mbant44eshagcyg16sam4rsg (referenced by guest invoice INV-2027000019; removed by the hourly reset)
+2027-01-02T07:46:19.195Z INFO  [w:2] cleanup kept: delete category 01mbant3m4dts73yyy2a6w3dv3 (referenced by guest invoice INV-2027000019; removed by the hourly reset)
+2027-01-02T07:46:19.739Z INFO  [w:2] cleanup kept: delete brand 01mbant33xdzv1w6h9ks22387q (referenced by guest invoice INV-2027000019; removed by the hourly reset)

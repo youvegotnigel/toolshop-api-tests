@@ -1,0 +1,3 @@
+2027-01-02T07:45:03.051Z INFO  [w:1] Registered test customer 01mbanqwyk5990jrt336bwg6gp
+2027-01-02T07:45:03.783Z INFO  [w:1] Logged in as customer (token valid 300s)
+2027-01-02T07:45:04.451Z INFO  [w:1] Logged in as admin (token valid 300s)
